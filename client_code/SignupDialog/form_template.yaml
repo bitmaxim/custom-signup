@@ -1,0 +1,88 @@
+container: {type: ColumnPanel}
+components:
+- type: Label
+  properties: {role: null, width: default, align: left, border: '', foreground: '',
+    visible: true, text: 'Your name:', font_size: null, font: '', spacing_above: small,
+    icon_align: left, spacing_below: none, italic: false, background: '', bold: false,
+    underline: false, icon: ''}
+  name: label_1
+  layout_properties:
+    col_widths: {}
+    grid_position: ALHCVJ,CPNTVS
+- type: TextBox
+  properties: {role: null, width: default, align: left, hide_text: false, placeholder: Enter your name,
+    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
+    font: '', spacing_above: none, type: text, spacing_below: small, italic: false,
+    background: '', bold: false, underline: false}
+  name: name_box
+  layout_properties:
+    col_widths: {}
+    grid_position: OLVQUY,UAOPKM
+  event_bindings: {pressed_enter: focus_email}
+- type: Label
+  properties: {role: null, width: default, align: left, border: '', foreground: '',
+    visible: true, text: 'Email address:', font_size: null, font: '', spacing_above: small,
+    icon_align: left, spacing_below: none, italic: false, background: '', bold: false,
+    underline: false, icon: ''}
+  name: label_3
+  layout_properties:
+    col_widths: {}
+    grid_position: NMIAMN,SFFOPJ
+- type: TextBox
+  properties: {role: null, width: default, align: left, hide_text: false, placeholder: email@address.com,
+    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
+    font: '', spacing_above: none, type: text, spacing_below: small, italic: false,
+    background: '', bold: false, underline: false}
+  name: email_box
+  layout_properties:
+    col_widths: {}
+    grid_position: URBQEC,NCEYWG
+  event_bindings: {pressed_enter: focus_password}
+- type: Label
+  properties: {role: null, width: default, align: left, border: '', foreground: '',
+    visible: true, text: 'Password:', font_size: null, font: '', spacing_above: small,
+    icon_align: left, spacing_below: none, italic: false, background: '', bold: false,
+    underline: false, icon: ''}
+  name: label_4
+  layout_properties:
+    col_widths: {}
+    grid_position: VBITVZ,TJONXH
+- type: TextBox
+  properties: {role: null, width: default, align: left, hide_text: true, placeholder: '',
+    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
+    font: '', spacing_above: none, type: text, spacing_below: small, italic: false,
+    background: '', bold: false, underline: false}
+  name: password_box
+  layout_properties:
+    col_widths: {}
+    grid_position: UYXHSD,JEHAPE
+  event_bindings: {pressed_enter: focus_password_repeat}
+- type: Label
+  properties: {role: null, width: default, align: left, border: '', foreground: '',
+    visible: true, text: 'Re-enter password:', font_size: null, font: '', spacing_above: small,
+    icon_align: left, spacing_below: none, italic: false, background: '', bold: false,
+    underline: false, icon: ''}
+  name: label_4_copy
+  layout_properties:
+    col_widths: {}
+    grid_position: CVJNJV,RVRIVG
+- type: TextBox
+  properties: {role: null, width: default, align: left, hide_text: true, placeholder: '',
+    border: '', enabled: true, foreground: '', visible: true, text: '', font_size: null,
+    font: '', spacing_above: none, type: text, spacing_below: small, italic: false,
+    background: '', bold: false, underline: false}
+  name: password_repeat_box
+  layout_properties:
+    col_widths: {}
+    grid_position: VGEYVU,POMBNU
+  event_bindings: {pressed_enter: close_alert}
+- type: Label
+  properties: {role: null, align: left, tooltip: '', border: '', foreground: red,
+    visible: false, text: '', font_size: null, font: '', spacing_above: small, icon_align: left,
+    spacing_below: small, italic: false, background: '', bold: true, underline: false,
+    icon: ''}
+  name: signup_err_lbl
+  layout_properties:
+    col_widths: {}
+    grid_position: UKJSMH,QEFRXM
+is_package: true

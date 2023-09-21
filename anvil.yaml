@@ -1,0 +1,55 @@
+correct_dependency_ids: {}
+dependencies: []
+services:
+- source: /runtime/services/tables.yml
+  client_config: {}
+  server_config: {}
+- source: /runtime/services/anvil/users.yml
+  client_config: {allow_signup: false, enable_automatically: true, use_email: true,
+    confirm_email: true}
+  server_config: {user_table: 516870}
+- source: /runtime/services/anvil/email.yml
+  client_config: {}
+  server_config: {}
+startup: {type: module, module: Module1}
+package_name: custom_signup
+allow_embedding: false
+name: Clone of Custom sign-up flow
+runtime_options: {version: 2, client_version: '3', server_version: python3-full, server_spec: null}
+metadata: {}
+db_schema:
+- name: Users
+  id: 48600
+  python_name: users
+  columns:
+    0q+0+x_etuc=:
+      name: email
+      type: string
+      admin_ui: {order: 0, width: 200}
+    4NnJiE3v10M=:
+      name: password_hash
+      type: string
+      admin_ui: {order: 2, width: 200}
+    BMOJCyXI+HQ=:
+      name: last_login
+      type: datetime
+      admin_ui: {order: 6, width: 200}
+    EMPx9gDog4c=:
+      name: confirmed_email
+      type: bool
+      admin_ui: {order: 5, width: 200}
+    GiUDEMR_d2w=:
+      name: link_key
+      type: string
+      admin_ui: {order: 4, width: 200}
+    v4kCbvaoego=:
+      name: name
+      type: string
+      admin_ui: {order: 3, width: 200}
+    xEJ8UA8NT0I=:
+      name: enabled
+      type: bool
+      admin_ui: {order: 1, width: 100}
+  access: {python_name: users, app_id: 3HBGAFAGNJ6FUQZV, server: full, client: none,
+    table_id: 48600}
+renamed: true
