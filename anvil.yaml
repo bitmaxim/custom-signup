@@ -18,38 +18,30 @@ name: Clone of Custom sign-up flow
 runtime_options: {version: 2, client_version: '3', server_version: python3-full, server_spec: null}
 metadata: {}
 db_schema:
-- name: Users
-  id: 48600
-  python_name: users
-  columns:
-    0q+0+x_etuc=:
-      name: email
+  users:
+    title: Users
+    client: none
+    server: full
+    columns:
+    - name: email
+      admin_ui: {width: 200}
       type: string
-      admin_ui: {order: 0, width: 200}
-    4NnJiE3v10M=:
-      name: password_hash
+    - name: enabled
+      admin_ui: {width: 100}
+      type: bool
+    - name: password_hash
+      admin_ui: {width: 200}
       type: string
-      admin_ui: {order: 2, width: 200}
-    BMOJCyXI+HQ=:
-      name: last_login
+    - name: name
+      admin_ui: {width: 200}
+      type: string
+    - name: link_key
+      admin_ui: {width: 200}
+      type: string
+    - name: confirmed_email
+      admin_ui: {width: 200}
+      type: bool
+    - name: last_login
+      admin_ui: {width: 200}
       type: datetime
-      admin_ui: {order: 6, width: 200}
-    EMPx9gDog4c=:
-      name: confirmed_email
-      type: bool
-      admin_ui: {order: 5, width: 200}
-    GiUDEMR_d2w=:
-      name: link_key
-      type: string
-      admin_ui: {order: 4, width: 200}
-    v4kCbvaoego=:
-      name: name
-      type: string
-      admin_ui: {order: 3, width: 200}
-    xEJ8UA8NT0I=:
-      name: enabled
-      type: bool
-      admin_ui: {order: 1, width: 100}
-  access: {python_name: users, app_id: 3HBGAFAGNJ6FUQZV, server: full, client: none,
-    table_id: 48600}
 renamed: true
