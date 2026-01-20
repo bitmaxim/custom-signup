@@ -1,4 +1,7 @@
 unique_ids:
+  assets:
+    standard-page.html: N6EKR5MEN2LUS7VYOI7VJY22IYUHP6IW
+    theme.css: XHYWHI42REXU23UFFVGPZACOZPM3BMIV
   forms:
     ForgottenPasswordDialog: VDITCMCWEP56F6CGO6FPWJSLGEFSY2LY
     LoginDialog: TLYCHXWTDTZAJWFNYC6O3VHUF4YJQCY6
@@ -8,8 +11,6 @@ unique_ids:
   modules:
     Module1: 24Q7CT7XCZD2CGA7Q6BEPOJRXDZP7LHI
     login_flow: QI2XIFGZX2C7X7LO7HVBDFEK2SMOYQ4R
+  scripts: {}
   server_modules:
     ServerModule1: LJTYJJ3WR44ZVW5W5NZOFQVKLEEFETNB
-  assets:
-    standard-page.html: N6EKR5MEN2LUS7VYOI7VJY22IYUHP6IW
-    theme.css: XHYWHI42REXU23UFFVGPZACOZPM3BMIV
